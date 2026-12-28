@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Shop</string>
+    <string name="my_cart">My Cart</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added">%1$s added to cart</string>
+    <string name="product_image">Product image</string>
+    <string name="unit_price">Price: %1$s</string>
+    <string name="quantity">Qty: %1$d</string>
+    <string name="subtotal">Subtotal: %1$s</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="checkout">Checkout</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="update_quantity">Update Quantity</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove">Remove</string>
+    <string name="confirm_order">Place order for %1$s?</string>
+    <string name="place_order">Place Order</string>
+    <string name="order_placed">Order placed successfully!</string>
+</resources>
